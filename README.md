@@ -21,7 +21,10 @@ Add [the latest version](https://central.sonatype.com/artifact/io.github.track-a
 ```gradle
     dependencies {
         ...
-        implementation 'io.github.track-asia:android-sdk:11.5.1'
+        // TrackAsia Android SDK (Maven Central)
+implementation 'io.github.track-asia:android-sdk:2.0.3'
+implementation 'io.github.track-asia:geojson:2.0.2'
+implementation 'io.github.track-asia:turf:2.0.2'
         ...
     }
 ```
@@ -72,7 +75,7 @@ class MainActivity : AppCompatActivity() {
         // Init the MapView
         mapView = rootView.findViewById(R.id.mapView)
         mapView.getMapAsync { map ->
-            map.setStyle("https://maps.track-asia.com/styles/v1/streets.json?key=public_key")
+            map.setStyle("https://maps.track-asia.com/styles/v2/streets.json?key=public")
             map.cameraPosition = CameraPosition.Builder().target(LatLng(0.0,0.0)).zoom(1.0).build()
         }
     }
