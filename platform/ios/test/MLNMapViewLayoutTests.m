@@ -94,6 +94,14 @@
     [super tearDown];
 }
 
+- (void)testDefaultLogoSize {
+    UIImageView *logoView = self.mapView.logoView;
+    XCTAssertEqualWithAccuracy(logoView.image.size.width, 21.0, 0.01);
+    XCTAssertEqualWithAccuracy(logoView.image.size.height, 21.0, 0.01);
+    XCTAssertEqualWithAccuracy(CGRectGetWidth(logoView.frame), 21.0, 0.01);
+    XCTAssertEqualWithAccuracy(CGRectGetHeight(logoView.frame), 21.0, 0.01);
+}
+
 - (void)testOrnamentPlacement {
 
     CGFloat margin = 8.0;

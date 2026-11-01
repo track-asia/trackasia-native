@@ -17,6 +17,7 @@ import static androidx.test.espresso.matcher.ViewMatchers.isDisplayed;
 import static androidx.test.espresso.matcher.ViewMatchers.withTagValue;
 import static org.hamcrest.Matchers.is;
 import static org.hamcrest.Matchers.not;
+import static org.junit.Assert.assertEquals;
 
 public class LogoTest extends EspressoTest {
 
@@ -24,6 +25,19 @@ public class LogoTest extends EspressoTest {
   public void testDefault() {
     validateTestSetup();
     onView(withTagValue(is("logoView"))).check(matches(isDisplayed()));
+  }
+
+  @Test
+  public void testDefaultSize() {
+    validateTestSetup();
+    onView(withTagValue(is("logoView"))).check((view, exception) -> {
+      if (exception != null) {
+        throw exception;
+      }
+      float expectedSize = 21 * view.getResources().getDisplayMetrics().density;
+      assertEquals(expectedSize, view.getWidth(), 1.0f);
+      assertEquals(expectedSize, view.getHeight(), 1.0f);
+    });
   }
 
   @Test

@@ -1,0 +1,32 @@
+test_android_copies_match (__main__.LogoAssetsTest.test_android_copies_match) ... ok
+test_android_density_sizes (__main__.LogoAssetsTest.test_android_density_sizes) ... ok
+test_ios_scale_and_embedded_pixels (__main__.LogoAssetsTest.test_ios_scale_and_embedded_pixels) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.011s
+
+OK
+PASS res/drawable-hdpi-v4/trackasia_logo_icon.png: (32, 32), matches source size
+PASS res/drawable-mdpi-v4/trackasia_logo_icon.png: (21, 21), matches source size
+PASS res/drawable-xhdpi-v4/trackasia_logo_icon.png: (42, 42), matches source size
+PASS res/drawable-xxhdpi-v4/trackasia_logo_icon.png: (63, 63), matches source size
+PASS res/drawable-xxxhdpi-v4/trackasia_logo_icon.png: (84, 84), matches source size
+SHA256 platform/android/TrackAsiaAndroid/build/outputs/aar/TrackAsiaAndroid-drawable-release.aar: 7eea7a62cc6879e65cfde2ce3f0617ca84ea0fbcaccb75e73f3b626f13ccce4d
+PASS res/drawable-hdpi-v4/trackasia_logo_icon.png: (32, 32), matches source size
+PASS res/drawable-mdpi-v4/trackasia_logo_icon.png: (21, 21), matches source size
+PASS res/drawable-xhdpi-v4/trackasia_logo_icon.png: (42, 42), matches source size
+PASS res/drawable-xxhdpi-v4/trackasia_logo_icon.png: (63, 63), matches source size
+PASS res/drawable-xxxhdpi-v4/trackasia_logo_icon.png: (84, 84), matches source size
+SHA256 ../trackasia-demo-android-version-2/demo/app/build/outputs/apk/debug/app-debug.apk: 73c7a3370ffe1d64bf22696b4091a3d3b57c9c3118041fd992e39c8e03ad9a81
+PASS trackasia-logo-icon @1x: 21px / 1 = 21pt
+PASS trackasia-logo-icon @1x: 21px / 1 = 21pt
+PASS trackasia-logo-icon @2x: 42px / 2 = 21pt
+PASS trackasia-logo-icon @2x: 42px / 2 = 21pt
+PASS trackasia-logo-icon @3x: 63px / 3 = 21pt
+PASS trackasia-logo-icon @3x: 63px / 3 = 21pt
+PASS trackasia-logo-stroke-gray @1x: 21px / 1 = 21pt
+PASS trackasia-logo-stroke-gray @1x: 21px / 1 = 21pt
+PASS trackasia-logo-stroke-gray @2x: 42px / 2 = 21pt
+PASS trackasia-logo-stroke-gray @2x: 42px / 2 = 21pt
+PASS trackasia-logo-stroke-gray @3x: 63px / 3 = 21pt
+PASS trackasia-logo-stroke-gray @3x: 63px / 3 = 21pt

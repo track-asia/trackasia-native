@@ -1,0 +1,12 @@
+PASS control AAR: only five original 35dp logo PNGs differ
+res/drawable-hdpi-v4/trackasia_logo_icon.png
+res/drawable-mdpi-v4/trackasia_logo_icon.png
+res/drawable-xhdpi-v4/trackasia_logo_icon.png
+res/drawable-xxhdpi-v4/trackasia_logo_icon.png
+res/drawable-xxxhdpi-v4/trackasia_logo_icon.png
+PASS classes.jar and all native libraries are byte-identical
+
+11-01 18:30:17.406  3487  3487 E AndroidRuntime: Process: com.trackasia.sample, PID: 3487
+11-01 18:30:17.406  3487  3487 E AndroidRuntime: Caused by: java.lang.IllegalStateException: Fragment androidx.navigation.fragment.NavHostFragment did not create a view.
+11-01 18:35:31.040  4858  4858 E AndroidRuntime: Process: com.trackasia.sample, PID: 4858
+11-01 18:35:31.040  4858  4858 E AndroidRuntime: Caused by: java.lang.IllegalStateException: Fragment androidx.navigation.fragment.NavHostFragment did not create a view.

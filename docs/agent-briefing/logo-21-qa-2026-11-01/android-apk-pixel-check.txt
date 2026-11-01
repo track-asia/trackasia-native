@@ -1,0 +1,5 @@
+PASS mdpi: APK decoded RGBA pixels exactly match source, 21x21
+PASS hdpi: APK decoded RGBA pixels exactly match source, 32x32
+PASS xhdpi: APK decoded RGBA pixels exactly match source, 42x42
+PASS xxhdpi: APK decoded RGBA pixels exactly match source, 63x63
+PASS xxxhdpi: APK decoded RGBA pixels exactly match source, 84x84

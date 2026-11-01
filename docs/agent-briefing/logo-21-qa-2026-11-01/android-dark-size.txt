@@ -1,0 +1,2 @@
+PASS logoView id=4 parentBounds=[10,1466,65,1521] density=2.625 sizePx=55x55 sizeDp=20.952x20.952 visibility=0
+PASS logoView id=9 parentBounds=[10,1466,65,1521] density=2.625 sizePx=55x55 sizeDp=20.952x20.952 visibility=0

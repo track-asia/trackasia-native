@@ -1,0 +1,13 @@
+Android core resource verification (-Ptrackasia.abis=none):
+BUILD SUCCESSFUL in 23s
+21 actionable tasks: 1 executed, 20 up-to-date
+
+Android sample with local 21dp AAR:
+BUILD SUCCESSFUL in 3s
+39 actionable tasks: 5 executed, 34 up-to-date
+
+Controlled sample with original 35dp logos and identical other AAR contents:
+BUILD SUCCESSFUL in 14s
+39 actionable tasks: 13 executed, 26 up-to-date
+
+iOS asset catalog compilation: PASS; all compiled logo scales checked in asset-check.txt
