@@ -2,10 +2,12 @@ package com.trackasia.android.maps
 
 import android.content.Context
 import android.content.res.Resources
+import android.graphics.Color
 import android.view.Gravity
 import android.view.View
 import android.widget.FrameLayout
 import android.widget.ImageView
+import com.trackasia.android.R
 import com.trackasia.android.camera.CameraPosition
 import com.trackasia.android.maps.widgets.CompassView
 import org.junit.Assert
@@ -73,6 +75,25 @@ class UiSettingsTest {
     @Test
     fun testSanity() {
         Assert.assertNotNull("uiSettings should not be null", uiSettings)
+    }
+
+    @Test
+    fun testDefaultAttributionPlacementWithoutXml() {
+        Mockito.`when`(mapview.initialiseAttributionView()).thenReturn(attributionView)
+        Mockito.`when`(attributionView.layoutParams).thenReturn(layoutParams)
+        Mockito.`when`(resources.getDimension(R.dimen.trackasia_four_dp)).thenReturn(8f)
+
+        uiSettings!!.initialise(
+            context,
+            TrackAsiaMapOptions().compassEnabled(false).logoEnabled(false)
+                .attributionTintColor(Color.BLUE)
+        )
+
+        Assert.assertEquals(Gravity.BOTTOM or Gravity.END, uiSettings!!.attributionGravity)
+        Assert.assertEquals(8, uiSettings!!.attributionMarginLeft)
+        Assert.assertEquals(8, uiSettings!!.attributionMarginTop)
+        Assert.assertEquals(8, uiSettings!!.attributionMarginRight)
+        Assert.assertEquals(8, uiSettings!!.attributionMarginBottom)
     }
 
     @Test

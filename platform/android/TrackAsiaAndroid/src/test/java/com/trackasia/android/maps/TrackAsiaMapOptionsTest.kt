@@ -2,12 +2,14 @@ package com.trackasia.android.maps
 
 import android.graphics.Color
 import android.view.Gravity
+import com.trackasia.android.R
 import com.trackasia.android.camera.CameraPosition
 import com.trackasia.android.constants.TrackAsiaConstants
 import com.trackasia.android.geometry.LatLng
 import org.junit.Assert
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import java.util.*
@@ -126,7 +128,7 @@ class TrackAsiaMapOptionsTest {
     @Test
     fun testAttributionGravity() {
         Assert.assertEquals(
-            Gravity.BOTTOM or Gravity.START,
+            Gravity.BOTTOM or Gravity.END,
             TrackAsiaMapOptions().attributionGravity
         )
         Assert.assertEquals(
@@ -137,6 +139,33 @@ class TrackAsiaMapOptionsTest {
             Gravity.START.toLong(),
             TrackAsiaMapOptions().attributionGravity(Gravity.BOTTOM).attributionGravity.toLong()
         )
+    }
+
+    @Test
+    fun testDefaultAttributionAttributes() {
+        val context = RuntimeEnvironment.getApplication()
+        val options = TrackAsiaMapOptions.createFromAttributes(context, null)
+        val margin = (4f * context.resources.displayMetrics.density).toInt()
+
+        Assert.assertEquals(Gravity.BOTTOM or Gravity.END, options.attributionGravity)
+        Assert.assertArrayEquals(intArrayOf(margin, margin, margin, margin), options.attributionMargins)
+        Assert.assertEquals(Gravity.BOTTOM or Gravity.START, options.logoGravity)
+    }
+
+    @Test
+    fun testCustomAttributionAttributesArePreserved() {
+        val context = RuntimeEnvironment.getApplication()
+        val attributes = Robolectric.buildAttributeSet()
+            .addAttribute(R.attr.trackasia_uiAttributionGravity, "top|start")
+            .addAttribute(R.attr.trackasia_uiAttributionMarginLeft, "20dp")
+            .addAttribute(R.attr.trackasia_uiAttributionMarginBottom, "30dp")
+            .build()
+        val options = TrackAsiaMapOptions.createFromAttributes(context, attributes)
+        val density = context.resources.displayMetrics.density
+
+        Assert.assertEquals(Gravity.TOP or Gravity.START, options.attributionGravity)
+        Assert.assertEquals((20f * density).toInt(), options.attributionMargins!![0])
+        Assert.assertEquals((30f * density).toInt(), options.attributionMargins!![3])
     }
 
     @Test

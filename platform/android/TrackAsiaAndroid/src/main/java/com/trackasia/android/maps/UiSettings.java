@@ -291,8 +291,7 @@ public final class UiSettings {
       // user did not specify margins when programmatically creating a map
       Resources resources = context.getResources();
       int margin = (int) resources.getDimension(R.dimen.trackasia_four_dp);
-      int leftMargin = (int) resources.getDimension(R.dimen.trackasia_ninety_two_dp);
-      setAttributionMargins(leftMargin, margin, margin, margin);
+      setAttributionMargins(margin, margin, margin, margin);
     }
   }
 
@@ -686,7 +685,7 @@ public final class UiSettings {
    * <p>
    * Sets the gravity of the attribution.
    * </p>
-   * By default, the attribution is in the bottom left corner next to the TrackAsia logo.
+   * By default, the attribution is in the bottom end corner (bottom right in left-to-right layouts).
    *
    * @param gravity Android SDK Gravity.
    */

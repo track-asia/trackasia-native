@@ -1,0 +1,2 @@
+PASS attrView bounds=[1015,1466,1070,1521] parent=1080x1531 gravity=8388693 density=2.625 sizeDp=20.952x20.952 edgeGapsPx=right:10,bottom:10
+PASS logoView bounds=[10,1466,65,1521] parent=1080x1531 gravity=8388691 density=2.625 sizeDp=20.952x20.952 edgeGapsPx=right:1015,bottom:10

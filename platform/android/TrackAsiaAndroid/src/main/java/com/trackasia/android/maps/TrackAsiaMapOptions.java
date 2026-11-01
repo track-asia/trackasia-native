@@ -38,7 +38,6 @@ public class TrackAsiaMapOptions implements Parcelable {
 
   private static final int LIGHT_GRAY = 0xFFF0E9E1; // RGB(240, 233, 225))
   private static final float FOUR_DP = 4f;
-  private static final float NINETY_TWO_DP = 92f;
   private static final int UNDEFINED_COLOR = -1;
 
   private CameraPosition cameraPosition;
@@ -58,7 +57,7 @@ public class TrackAsiaMapOptions implements Parcelable {
   @ColorInt
   private int attributionTintColor = UNDEFINED_COLOR;
   private boolean attributionEnabled = true;
-  private int attributionGravity = Gravity.BOTTOM | Gravity.START;
+  private int attributionGravity = Gravity.BOTTOM | Gravity.END;
   private int[] attributionMargins;
 
   private double minZoom = TrackAsiaConstants.MINIMUM_ZOOM;
@@ -257,10 +256,10 @@ public class TrackAsiaMapOptions implements Parcelable {
       trackasiaMapOptions.attributionEnabled(typedArray.getBoolean(
         R.styleable.trackasia_MapView_trackasia_uiAttribution, true));
       trackasiaMapOptions.attributionGravity(typedArray.getInt(
-        R.styleable.trackasia_MapView_trackasia_uiAttributionGravity, Gravity.BOTTOM | Gravity.START));
+        R.styleable.trackasia_MapView_trackasia_uiAttributionGravity, Gravity.BOTTOM | Gravity.END));
       trackasiaMapOptions.attributionMargins(new int[] {
         (int) (typedArray.getDimension(R.styleable.trackasia_MapView_trackasia_uiAttributionMarginLeft,
-          NINETY_TWO_DP * pxlRatio)),
+          FOUR_DP * pxlRatio)),
         (int) (typedArray.getDimension(R.styleable.trackasia_MapView_trackasia_uiAttributionMarginTop,
           FOUR_DP * pxlRatio)),
         (int) (typedArray.getDimension(R.styleable.trackasia_MapView_trackasia_uiAttributionMarginRight,
