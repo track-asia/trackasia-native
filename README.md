@@ -1,8 +1,10 @@
-[![TrackAsia Logo](https://track-asia.com/img/trackasia-logo-big.svg)](https://track-asia.com/)
+[![TrackAsia Logo](https://track-asia.com/assets-v2/images/logo-white.png)](https://track-asia.com/)
 
 # TrackAsia Native
 
-[![codecov](https://codecov.io/github/trackasia/trackasia-native/branch/main/graph/badge.svg?token=8ZQRRY56ZA)](https://codecov.io/github/trackasia/trackasia-native) [![](https://img.shields.io/badge/Slack-%23trackasia--native-2EB67D?logo=slack)](https://slack.openstreetmap.us/)
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.track-asia/android-sdk?label=android-sdk)](https://central.sonatype.com/artifact/io.github.track-asia/android-sdk)
+[![CocoaPods](https://img.shields.io/cocoapods/v/TrackAsia)](https://cocoapods.org/pods/TrackAsia)
+[![License](https://img.shields.io/badge/license-BSD--2--Clause-blue.svg)](LICENSE.md)
 
 TrackAsia Native is a free and open-source library for publishing maps in your apps and desktop applications on various platforms. Fast displaying of maps is possible thanks to GPU-accelerated vector tile rendering.
 
@@ -38,9 +40,6 @@ Add a `MapView` to your layout XML file:
     android:layout_height="match_parent"
     />
 ```
-
-> [!TIP]
-> There are external projects such as [Ramani Maps](https://github.com/ramani-maps/ramani-maps) and [TrackAsia Compose Playground](https://github.com/Rallista/trackasia-compose-playground) available to integrate TrackAsia Native Android with Compose-based projects.
 
 Next, initialize the map in an activity:
 
@@ -118,11 +117,11 @@ class MainActivity : AppCompatActivity() {
 ```
 </details>
 
-For more information, refer to the [Android API Documentation](https://track-asia.com/trackasia-native/android/api/), [Android Examples Documentation](https://track-asia.com/trackasia-native/android/examples/getting-started/) or the [TrackAsia Native Android `README.md`](platform/android/README.md).
+For more information, refer to the [TrackAsia Android Document & Samples](https://github.com/track-asia/trackasia-android-document) or the [TrackAsia Native Android `README.md`](platform/android/README.md).
 
 ## iOS
 
-You can find TrackAsia Native iOS on [Cocoapods](https://cocoapods.org/) and on the [Swift Package Index](https://swiftpackageindex.com/trackasia/trackasia-gl-native-distribution). You can also TrackAsia Native iOS [as a dependency to Xcode directly](https://track-asia.com/trackasia-native/ios/latest/documentation/trackasia-native-for-ios/gettingstarted/#Add-TrackAsia-Native-as-a-dependency).
+You can find TrackAsia Native iOS on [CocoaPods](https://cocoapods.org/pods/TrackAsia), or integrate it with Swift Package Manager using the [trackasia-gl-native-distribution](https://github.com/track-asia/trackasia-gl-native-distribution) repository. See the [TrackAsia iOS Document & Samples](https://github.com/track-asia/trackasia-ios-document) for step-by-step integration guides.
 
 TrackAsia Native iOS uses UIKit. To integrate it with an UIKit project, you can use
 
@@ -158,17 +157,15 @@ struct SimpleMap: UIViewRepresentable {
 }
 ```
 
-You can also use [TrackAsiaSwiftUI](https://github.com/track-asia/swiftui-dsl), a wrapper around TrackAsia Native iOS that offers a declarative API like SwiftUI.
-
-The [iOS Documentation](https://track-asia.com/trackasia-native/ios/latest/documentation/trackasia/) contains many examples and the entire API of the library. You might also want to check out the [TrackAsia Native iOS `README.md`](platform/ios/README.md).
+You might also want to check out the [TrackAsia Native iOS `README.md`](platform/ios/README.md).
 
 ## Node.js
 
-There is an [npm package](https://www.npmjs.com/package/@trackasia/trackasia-gl-native) for using TrackAsia Native in a Node.js project. The source code of this project [can be found in this repository](https://github.com/track-asia/trackasia-native/tree/main/platform/node).
+The source code of the Node.js bindings [can be found in this repository](https://github.com/track-asia/trackasia-native/tree/main/platform/node).
 
 ## Qt
 
-Please check out the [`trackasia/trackasia-native-qt` repository](https://github.com/track-asia/trackasia-native-qt) to learn how to integrate TrackAsia Native with a Qt project.
+See [`platform/qt`](platform/qt/README.md) in this repository to learn how to integrate TrackAsia Native with a Qt project.
 
 ## Other Platforms
 
@@ -195,15 +192,14 @@ Check out issues labelled as a [good first issue](https://github.com/track-asia/
 ## Core
 
 - [`CONTRIBUTING.md`](CONTRIBUTING.md)
-- [TrackAsia Native Markdown Book](https://track-asia.com/trackasia-native/docs/book/design/ten-thousand-foot-view.html): architectural notes
-- [GitHub Wiki](https://github.com/track-asia/trackasia-native/wiki): low-friction way to share information with the community
-- [Core C++ API Documentation](https://track-asia.com/trackasia-native/cpp/api/) (unstable)
+- [`ARCHITECTURE.md`](ARCHITECTURE.md): architectural notes
+- [TrackAsia documentation](https://docs.track-asia.com/)
 
 ## Android
 
 Open `platform/android` with Android Studio.
 
-More information: [`platform/android/DEVELOPING.md`](platform/android/DEVELOPING.md).
+More information: [`platform/android/README.md`](platform/android/README.md).
 
 ## iOS
 
@@ -216,57 +212,18 @@ xed platform/ios/TrackAsia.xcodeproj
 
 To generate and open the Xcode project.
 
-More information: [`platform/ios/CONTRIBUTING.md`](platform/ios/CONTRIBUTING.md).
+More information: [`platform/ios/README.md`](platform/ios/README.md).
 
 ## Other Platforms
 
 See [`/platform`](/platform) and navigate to the platform you are interested in for more information.
 
-## Getting Involved
+## Community & Support
 
-Join the `#trackasia-native` Slack channel at OSMUS. Get an invite at https://slack.openstreetmap.us/
-
-### Bounties 💰
-
-Thanks to our sponsors, we are able to award bounties to developers making contributions toward certain [bounty directions](https://github.com/track-asia/trackasia/issues?q=is%3Aissue+is%3Aopen+label%3A%22bounty+direction%22). To get started doing bounties, refer to the [step-by-step bounties guide](https://track-asia.com/roadmap/step-by-step-bounties-guide/).
-
-We thank everyone who supported us financially in the past and special thanks to the people and organizations who support us with recurring donations!
-
-Read more about the TrackAsia Sponsorship Program at [https://track-asia.com/sponsors/](https://track-asia.com/sponsors/).
-
-Gold:
-
-<a href="https://aws.amazon.com/location"><img src="https://track-asia.com/img/aws-logo.svg" alt="Logo AWS" width="25%"/></a>
-
-<a href="https://meta.com"><img src="https://track-asia.com/img/meta-logo.svg" alt="Logo Meta" width="25%"/></a>
-
-Silver:
-
-<a href="https://www.mierune.co.jp/?lang=en"><img src="https://track-asia.com/img/mierune-logo.svg" alt="Logo MIERUNE" width="25%"/></a>
-
-<a href="https://komoot.com/"><img src="https://track-asia.com/img/komoot-logo.svg" alt="Logo komoot" width="25%"/></a>
-
-<a href="https://www.jawg.io/"><img src="https://track-asia.com/img/jawgmaps-logo.svg" alt="Logo JawgMaps" width="25%"/></a>
-
-<a href="https://www.radar.com/"><img src="https://track-asia.com/img/radar-logo.svg" alt="Logo Radar" width="25%"/></a>
-
-<a href="https://www.microsoft.com/"><img src="https://track-asia.com/img/msft-logo.svg" alt="Logo Microsoft" width="25%"/></a>
-
-<a href="https://www.mappedin.com/"><img src="https://track-asia.com/img/mappedin-logo.svg" alt="Logo mappedin" width="25%"/></a>
-
-<a href="https://www.mapme.com/"><img src="https://track-asia.com/img/mapme-logo.svg" alt="Logo mapme" width="25%"/></a>
-
-Backers and Supporters:
-
-[![](https://opencollective.com/trackasia/backers.svg?avatarHeight=50&width=600)](https://opencollective.com/trackasia)
+- **Bug reports & feature requests**: use the [issue tracker](https://github.com/track-asia/trackasia-native/issues) of this repository.
+- **Integration guides & sample apps**: see the platform document repositories — [Android](https://github.com/track-asia/trackasia-android-document), [iOS](https://github.com/track-asia/trackasia-ios-document), [Flutter](https://github.com/track-asia/trackasia-flutter-document), [React Native](https://github.com/track-asia/trackasia-reactnative-document).
+- **Documentation**: [docs.track-asia.com](https://docs.track-asia.com/) · **Website**: [track-asia.com](https://track-asia.com)
 
 ## License
 
 **TrackAsia Native** is licensed under the [BSD 2-Clause License](./LICENSE.md).
-
-bazel run //platform/ios:xcodeproj --@rules_xcodeproj//xcodeproj:extra_common_flags="--//:renderer=metal"
-xed platform/ios/TrackAsia.xcodeproj
-
-bazel build --compilation_mode=opt --features=dead_strip,thin_lto --objc_enable_binary_stripping \
-  --apple_generate_dsym --output_groups=+dsyms --//:renderer=metal //platform/ios:TrackAsia.dynamic --embed_label=trackasia_ios_2.0.1
-
